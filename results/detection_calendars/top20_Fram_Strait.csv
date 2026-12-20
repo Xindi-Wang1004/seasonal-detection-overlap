@@ -1,0 +1,21 @@
+site,rank,feature_id,label,beta_det_k
+Fram_Strait,1,asv178,Rickettsiales uc,0.0012901926506078342
+Fram_Strait,2,asv206,Polaribacter,0.0006980179026708603
+Fram_Strait,3,asv499,Cryomorphaceae uc,0.0006390874764332474
+Fram_Strait,4,asv64,Sulfitobacter,0.0006123400819104742
+Fram_Strait,5,asv96,NS9 uc,0.0005821224402560037
+Fram_Strait,6,asv146,Cryomorphaceae uc,0.000565592006093881
+Fram_Strait,7,asv200,NS10,0.00048648693723676135
+Fram_Strait,8,asv126,NS4,0.00045980238546735615
+Fram_Strait,9,asv216,NS10,0.00045711975906785764
+Fram_Strait,10,asv496,MB11C04,0.0004433469007614793
+Fram_Strait,11,asv296,Arctic95B-14 uc,0.0004284227863568588
+Fram_Strait,12,asv384,Aliivibrio,0.000403890961838078
+Fram_Strait,13,asv272,HOC36 uc,0.000371323829277374
+Fram_Strait,14,asv137,NS2b,0.00036212705046957986
+Fram_Strait,15,asv43,Polaribacter,0.0003450374702042271
+Fram_Strait,16,asv278,Lentimonas,0.0003403415978894103
+Fram_Strait,17,asv88,Nitrincolaceae uc,0.00033439325210571596
+Fram_Strait,18,asv339,Cyclobacteriaceae uc,0.00031784058319987517
+Fram_Strait,19,asv111,BD2-11 uc,0.00029948927987776463
+Fram_Strait,20,asv282,Defluviicoccales uc,0.00029306960561577874

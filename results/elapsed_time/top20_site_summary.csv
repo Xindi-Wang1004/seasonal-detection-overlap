@@ -1,0 +1,5 @@
+site,mean_R,median_R,frac_R_gt_null_mean,frac_features_p_le_0.05,n_Cyanobacteria_or_Chloroplast,n_Bacteroidota,n_Proteobacteria,season_bias_mode,example_genera
+Bedford_Basin,0.4213750405169413,0.4686006344144653,1.0,1.0,1,13,5,autumn-biased,Polaribacter; Fluviicola; Ascidiaceihabitans; Lentibacter; Pseudoalteromonas
+Fram_Strait,0.3214130910092387,0.29208860671822934,1.0,0.95,0,10,6,summer-biased,Rickettsiales uc; Polaribacter; Cryomorphaceae uc; Sulfitobacter; NS9 uc
+L4,0.38725466696732286,0.42363744558600147,1.0,1.0,0,4,7,winter-biased,Formosa; Formosa; Sulfitobacter
+SPOTS,0.2609723720026379,0.25424580538178254,1.0,1.0,2,4,9,autumn-biased,Prochlorococcus_MIT9313; SAR92_clade; Formosa; SAR116_clade; Candidatus_Actinomarina

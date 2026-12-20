@@ -1,0 +1,2 @@
+contrast,mean_weak,mean_offset,abs_diff_means,frac_offset_in_weak_q05q95,frac_weak_opp_neg,frac_offset_opp_neg,frac_weak_cond_pos,frac_offset_cond_pos
+M_offset vs M_weak β_both,3.9780240837876316e-05,-0.0010960825092296439,0.00113586275006752,0.07,0.42,1.0,0.47,1.0

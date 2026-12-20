@@ -1,0 +1,2 @@
+gamma_point,n_obs,n_features_used,n_pairs_with_both,mean_absdiff,raw_beta_a_unweighted_pairs,gamma_boot_lo,gamma_boot_hi,gamma_boot_mean,frac_gamma_positive,B
+5.070032688807806e-05,360913,1658,1128,0.0007997460097226975,7.726382374997963e-05,1.8454534320044942e-05,0.00010480294933571475,5.7444350324467394e-05,0.9949748743718593,199

@@ -1,0 +1,16 @@
+statistic,value
+beta_a_from_pair_means,7.726382374997963e-05
+beta_a_pair,7.72638237499797e-05
+gamma_FE,5.070032688807806e-05
+gamma_boot_lo,1.8454534320044942e-05
+gamma_boot_hi,0.00010480294933571475
+frac_gamma_positive,0.9949748743718593
+beta_a_within,4.7537153390818055e-05
+beta_a_between,2.97266703591618e-05
+frac_S_W_dd,0.9376103924488911
+term_cond_within,0.007604954185168581
+term_cond_between,0.004755647951833406
+n_obs,360913.0
+n_features,1658.0
+n_pairs,1128.0
+B,199.0

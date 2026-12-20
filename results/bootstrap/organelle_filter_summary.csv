@@ -1,0 +1,5 @@
+site,regex,n_tax_rows,n_removed,n_chloroplast_flag,n_mitochondri_flag,n_in_count_table,n_boundary_cyano_chloro_string
+L4,(?i)chloroplast|mitochondri,65059,5051,4616,435,5051,4616
+Bedford_Basin,(?i)chloroplast|mitochondri,5532,618,465,153,618,465
+Fram_Strait,(?i)chloroplast|mitochondri,14462,531,0,531,531,0
+SPOTS,(?i)chloroplast|mitochondri,11743,3253,2432,821,351,2432

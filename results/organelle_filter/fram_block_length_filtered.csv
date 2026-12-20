@@ -1,0 +1,4 @@
+block_len,delta_beta,boot_lo,boot_hi,boot_mean,B,seed,protocol,organelle,self_identity,occupancy
+3,0.04089947179132396,0.00044444475738067326,0.08820592520416597,0.045611679764827065,499,20261112,primary_rng_after_L4_Bedford_bootstrap_and_references,filtered,excluded,fixed
+4,0.04089947179132396,0.0009065052035629121,0.09454248463758771,0.04702968408672992,499,20261112,primary_rng_after_L4_Bedford_bootstrap_and_references,filtered,excluded,fixed
+6,0.04089947179132396,0.0038470624739338935,0.09710666466690736,0.0473872397261061,499,20261112,primary_rng_after_L4_Bedford_bootstrap_and_references,filtered,excluded,fixed

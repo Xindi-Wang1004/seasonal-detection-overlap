@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Seasonal declines in detection overlap can conceal increasing relative-abundance differences among marine prokaryotes"
+message: "If you use this analysis archive, please cite the associated manuscript and this repository."
+type: software
+authors:
+  - family-names: Wang
+    given-names: Xindi
+    orcid: "https://orcid.org/0009-0003-5042-9534"
+  - family-names: Li
+    given-names: Yixue
+    orcid: "https://orcid.org/0000-0002-1198-7176"
+license: MIT

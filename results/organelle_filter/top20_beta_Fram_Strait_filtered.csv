@@ -1,0 +1,21 @@
+rank,feature_id,beta_det_k,frac_pos_beta,Kingdom,Phylum,Class,Order,Family,Genus,organelle_flag,site,filter
+1,asv178,0.001290192650607831,0.027983699718281286,Bacteria,Proteobacteria,Alphaproteobacteria,Rickettsiales,Rickettsiales uc,Rickettsiales uc,False,Fram_Strait,no_organelles
+2,asv206,0.0006980179026708593,0.01513969512779618,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,False,Fram_Strait,no_organelles
+3,asv499,0.0006390874764332467,0.013861520623138475,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Cryomorphaceae uc,False,Fram_Strait,no_organelles
+4,asv64,0.0006123400819104723,0.013281381636748269,Bacteria,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Sulfitobacter,False,Fram_Strait,no_organelles
+5,asv96,0.0005821224402560031,0.012625974547074556,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,NS9,NS9 uc,False,Fram_Strait,no_organelles
+6,asv146,0.0005655920060938806,0.01226743684684217,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Cryomorphaceae uc,False,Fram_Strait,no_organelles
+7,asv200,0.00048648693723676043,0.01055168339556594,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NS10,False,Fram_Strait,no_organelles
+8,asv126,0.00045980238546735686,0.00997290744030056,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4,False,Fram_Strait,no_organelles
+9,asv216,0.00045711975906785645,0.009914722477314925,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NS10,False,Fram_Strait,no_organelles
+10,asv496,0.00044334690076147903,0.009615995360146396,Bacteria,Verrucomicrobiota,Verrucomicrobiae,Opitutales,Puniceicoccaceae,MB11C04,False,Fram_Strait,no_organelles
+11,asv296,0.00042842278635685704,0.009292298014743393,Bacteria,Verrucomicrobiota,Lentisphaeria,Victivallales,Arctic95B-14,Arctic95B-14 uc,False,Fram_Strait,no_organelles
+12,asv384,0.0004038909618380779,0.008760213747675471,Bacteria,Proteobacteria,Gammaproteobacteria,Vibrionales,Vibrionaceae,Aliivibrio,False,Fram_Strait,no_organelles
+13,asv272,0.00037132382927737356,0.008053847254396456,Bacteria,Proteobacteria,Gammaproteobacteria,HOC36,HOC36 uc,HOC36 uc,False,Fram_Strait,no_organelles
+14,asv137,0.00036212705046957954,0.007854373248393156,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS2b,False,Fram_Strait,no_organelles
+15,asv43,0.0003450374702042277,0.007483707920054965,Bacteria,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,False,Fram_Strait,no_organelles
+16,asv278,0.0003403415978894104,0.007381856556453314,Bacteria,Verrucomicrobiota,Verrucomicrobiae,Opitutales,Puniceicoccaceae,Lentimonas,False,Fram_Strait,no_organelles
+17,asv88,0.0003343932521057155,0.007252839605261565,Bacteria,Proteobacteria,Gammaproteobacteria,Oceanospirillales,Nitrincolaceae,Nitrincolaceae uc,False,Fram_Strait,no_organelles
+18,asv339,0.0003178405831998755,0.006893819643414058,Bacteria,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Cyclobacteriaceae uc,False,Fram_Strait,no_organelles
+19,asv111,0.00029948927987776355,0.0064957881080746314,Bacteria,Gemmatimonadota,BD2-11,BD2-11 uc,BD2-11 uc,BD2-11 uc,False,Fram_Strait,no_organelles
+20,asv282,0.0002930696056157785,0.006356548253660693,Bacteria,Proteobacteria,Alphaproteobacteria,Defluviicoccales,Defluviicoccales uc,Defluviicoccales uc,False,Fram_Strait,no_organelles

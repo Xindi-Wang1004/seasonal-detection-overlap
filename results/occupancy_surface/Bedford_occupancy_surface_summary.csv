@@ -1,0 +1,2 @@
+n_grid,n_valid,n_reversal,frac_reversal_valid,primary_reversal,n_reversal_U_ge_0.85,n_reversal_U_le_0.80
+72,72,20,0.2777777777777778,True,20,0

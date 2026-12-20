@@ -1,0 +1,5 @@
+site,n_months,median_samples_per_month,min_samples,max_samples,months_with_gt1_sample,frac_months_multi,mean_samples_per_month
+L4,58,1.0,1,2,14,0.2413793103448276,1.2413793103448276
+Bedford_Basin,48,12.0,6,15,48,1.0,12.375
+Fram_Strait,24,2.0,1,4,16,0.6666666666666666,1.9166666666666667
+SPOTS,116,1.0,1,6,4,0.034482758620689655,1.1379310344827587

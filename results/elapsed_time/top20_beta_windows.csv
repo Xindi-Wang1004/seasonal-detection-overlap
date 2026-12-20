@@ -1,0 +1,81 @@
+site,rank,feature_id,beta_det_k,Phylum,Class,Order,Family,Genus,n_months_with_detection,R_circular,mean_month,season_bias,peak_month
+L4,1,AAGGCTTGACATACTACAGATTTCTTTGAAAGAGGAAAGTGCCTTCGGGAATGTAGATAC,0.0004470042822749,,,,,,10,0.264482954968065,2.5778297222371016,winter-biased,4
+L4,2,AGGGCTTAAATGTAGTTTGACCGGCTTGGAAACAGGCCTTCTCTTCGGAGCAGATTACA,0.000380612516882,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,,11,0.2761370510223916,7.200315456017217,summer-biased,4
+L4,3,AGGGCTTAAATGTAAGTTGCATTAGTTAGAGATAGCTATTTCTTCGGACCACTTACA,0.0003775297779213,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Formosa,12,0.16796992601684957,8.045039097849639,summer-biased,5
+L4,4,TGGGTTTGACATGTCAGAGAAAGTTTTCCGAAAGGAGAACCCTTTAATAATTTATTATTAAACTCTGTCAC,0.0003693720266919,Marinimicrobia (SAR406 clade),,,,,12,0.23608815019819807,12.156482343890392,winter-biased,1
+L4,5,AACCTTTGAAATCCAGAGAAGTCACCAGAGATGGAGATGTGCCTTCGGGAACTCTGTGAC,0.0002994371514288,Proteobacteria,Gammaproteobacteria,,,,10,0.43943763606564645,1.1639006733656454,winter-biased,1
+L4,6,AGGGCTTAAATGTAAGTTGCATTAGTTAGAGATAACTATTTCTTCGGACCACTTACA,0.0002735963360034,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Formosa,9,0.4599553411954253,6.5148924825647905,summer-biased,6
+L4,7,AACCCTTGACATGCCTGGACAATCCGAGAGATCGGACTTTCCTTCGGGACCAGTGCAC,0.0002655360788235,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Sulfitobacter,12,0.2408630001151129,2.7518113902459094,winter-biased,1
+L4,8,TGGACTTGACATGTTAGTGAAAACTCTGTGAAAGCAGAGCCTTCTGCGAGCTTGCTCAAGGACACTATCAC,0.0002609856142515,Marinimicrobia (SAR406 clade),,,,,11,0.33412860831900426,12.224128406617991,winter-biased,1
+L4,9,TGGGCTTAAATGCAGAACGACAGACTATGAAAATAGTTTTTCTTCGGACGTTTTGCA,0.0002605324191046,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,,9,0.4983675938548464,7.049244465405307,summer-biased,6
+L4,10,TGGACTTGACATGTTAGTGAAAGTTTTGTGAAAGCAAAACCTTCTACGAGCTTGCTCAAGGACACTATCAC,0.000258782823475,Marinimicrobia (SAR406 clade),,,,,8,0.6299217021152753,1.0316146497749366,winter-biased,1
+L4,11,CAGACTTGACATCCTATTGAAACCTCCTGGAAACAGGAGGCCTCCTTCGGGACTTTAGGAC,0.0002292828428428,Gemmatimonadota,BD2-11 terrestrial group,,,,9,0.46108941035574863,12.274477279507792,winter-biased,1
+L4,12,CACTCTTGACATACCAATCGCGGAAACCAGAGATGGATTCTTTCAGTTCGGCTGGATTGGATAC,0.0002057929487894,Proteobacteria,Alphaproteobacteria,,,,9,0.4239276623977257,11.617471162052032,autumn-biased,1
+L4,13,TGGCCTTGACATCCTGCGAACTTTCTAGAGATAGATTGGTGCCTTCGGGAACGCAGTGAC,0.0002045737467023,Proteobacteria,Gammaproteobacteria,,,,12,0.20068855739684482,11.517861356294908,autumn-biased,1
+L4,14,TGGTCTTGACATCCTCGGACCGCTTCAGAGATGAAGTTTCCTCTTCGGAGGCCGAGTGAC,0.000203196551456,SAR324 clade(Marine group B),,,,,10,0.45704348894980745,12.525270217800236,winter-biased,1
+L4,15,AGGGCTTGACATGTCACAGATCTTTCTGAAAGGAAAGAGTGCCTTCGGGAATGTGAACAC,0.0001896813981416,,,,,,12,0.3200746411554476,12.362341661286047,winter-biased,1
+L4,16,TGCTTTTGACATACTTGGAACCCCTCAGAGATGAGGGGGTGCTTTTAGAACCAAGATAC,0.00018785401866,Proteobacteria,Gammaproteobacteria,HOC36,,,9,0.5379691204753773,12.419265053284494,winter-biased,1
+L4,17,TGGTCTTGACATCCTACGAACTTTCCAGAAATGGATTGGTGCCTTCGGGAGCGTAGTGAC,0.0001870153847719,Proteobacteria,Gammaproteobacteria,Oceanospirillales,Pseudohongiellaceae,Pseudohongiella,11,0.3511904084775252,11.978244258404205,autumn-biased,1
+L4,18,TGCCCTTGACATCCTCGGAAGGGACCGGAAACGGACCTGTGCCTTCGGGAACCGAGAGAC,0.0001657745977067,Proteobacteria,Gammaproteobacteria,UBA10353 marine group,,,10,0.48923291339958924,12.411216896733253,winter-biased,1
+L4,19,TAGATTTGACATGTTAAAGAAAGCCTCGCGAAAGCGAGGGCCTTTTTAAGTTTACTTAAAAACTTTTTCAC,0.0001544317630984,Marinimicrobia (SAR406 clade),,,,,10,0.4233472287742773,11.588511086802805,autumn-biased,2
+L4,20,TGGGCTCGAATGGATTTAGACAATTTCTGAAAGGAAATCTCTCTTCGGAGCTGAATTCA,0.000147393004483,,,,,,9,0.5331779440932984,7.698007928932144,summer-biased,6
+Bedford_Basin,1,ac68b56222edbbae13be372511197ccc,0.0039252533980211,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,11,0.32025812453575914,5.066158457332327,spring-biased,2
+Bedford_Basin,2,6198bfe5653ccfd83ce82cd1571cace6,0.0026795602430056,Bacteroidota,Bacteroidia,Flavobacteriales,Crocinitomicaceae,Fluviicola,8,0.5628425644513494,9.932120931031932,autumn-biased,8
+Bedford_Basin,3,10b26f620d7f7072558783e5b7575931,0.0023489545572125,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Ascidiaceihabitans,12,0.22159858230263535,10.280440814879016,autumn-biased,1
+Bedford_Basin,4,933c11c4e7bce3ca1f60f4da7776944f,0.0021109434549147,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Lentibacter,8,0.5153151869449679,9.982266310423766,autumn-biased,7
+Bedford_Basin,5,d611e9f7faf026f74954cca3751a0e39,0.0020947055053867,Proteobacteria,Gammaproteobacteria,Enterobacterales,Pseudoalteromonadaceae,Pseudoalteromonas,9,0.4802526180863009,2.1474345631425162,winter-biased,1
+Bedford_Basin,6,e77456507accc7bf12c223fcb132a292,0.0018813582759473,Cyanobacteria,Cyanobacteriia,Synechococcales,Cyanobiaceae,Synechococcus CC9902,12,0.17544356518900217,10.763711230633769,autumn-biased,1
+Bedford_Basin,7,fc82cc2dc41a16791d2c5e7ac662d276,0.0017262441995093,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Aurantivirga,12,0.11247812081076608,4.602251243065836,spring-biased,1
+Bedford_Basin,8,5a0def48ae374f8cd4b34c7fdf194c9f,0.0014198074554914,Bacteroidota,Bacteroidia,Chitinophagales,Saprospiraceae,,8,0.5827181088413498,10.156245717870926,autumn-biased,9
+Bedford_Basin,9,344cba00507a55f6059b4729f9d00579,0.0012362822804853,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,,8,0.6464101615137754,9.0,autumn-biased,8
+Bedford_Basin,10,717dc7be6d6a8fc3f17a7f86c6412d00,0.0011097973156906,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,6,0.6879865230329735,6.9269292088659675,summer-biased,5
+Bedford_Basin,11,e5037fa1407f8b23d369488884a49b8d,0.0010755753106181,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,5,0.7915353264309632,8.876997749134006,summer-biased,8
+Bedford_Basin,12,eef9faedd636af2c4c103b25e1fc14ea,0.0010303830458599,Crenarchaeota,Nitrososphaeria,Nitrosopumilales,Nitrosopumilaceae,Candidatus Nitrosopumilus,12,0.19138722090096807,13.0,winter-biased,1
+Bedford_Basin,13,bd7ae15722cd58284238e7c030c6fc0d,0.0010027225728583,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,11,0.25928107747047774,4.551532090364018,spring-biased,1
+Bedford_Basin,14,2a40676b720fe7e2365f85f1ce1b0244,0.0009877762996897,Proteobacteria,Alphaproteobacteria,SAR11 clade,Clade I,Clade Ia,11,0.1816325440463976,11.263711230633769,autumn-biased,1
+Bedford_Basin,15,80903bad5008a7bf88e931e1d6c50a8b,0.0009866242225371,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Formosa,12,0.23561910375767667,8.206867437100104,summer-biased,6
+Bedford_Basin,16,bda3d0bfea5955c23105730bb6e0f2c2,0.0009743802482768,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS5 marine group,7,0.6811497502634092,10.69088131983406,autumn-biased,10
+Bedford_Basin,17,27acff49e283e5b22e5dbdb3bb22afd1,0.0009681608237482,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS3a marine group,8,0.5841407138071478,7.650542180388196,summer-biased,7
+Bedford_Basin,18,4799c613f992470da623f6819055753b,0.0009076564863986,Bacteroidota,Rhodothermia,Balneolales,Balneolaceae,Balneola,9,0.5374479394304713,10.464623676803889,autumn-biased,8
+Bedford_Basin,19,bb4f9073c0b7368fddfdc2db73878b7e,0.0008804794647074,Proteobacteria,Gammaproteobacteria,Pseudomonadales,Thioglobaceae,SUP05 cluster,9,0.4569486507426298,10.676767267095965,autumn-biased,1
+Bedford_Basin,20,fb82f9169fd4dcd5acce82a9fc19445a,0.0008798733460662,Bacteroidota,Bacteroidia,Flavobacteriales,NS9 marine group,,11,0.2030549277798057,4.5456985198775515,spring-biased,1
+Fram_Strait,1,asv178,0.0012901926506078,Proteobacteria,Alphaproteobacteria,Rickettsiales,Rickettsiales uc,Rickettsiales uc,9,0.372043014989457,10.602251243065833,autumn-biased,1
+Fram_Strait,2,asv206,0.0006980179026708,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,9,0.43606630327063567,6.706867437100104,summer-biased,4
+Fram_Strait,3,asv499,0.0006390874764332,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Cryomorphaceae uc,9,0.43636080883622913,7.1144982940974,summer-biased,5
+Fram_Strait,4,asv64,0.0006123400819104,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Sulfitobacter,12,0.13009765750327992,7.0,summer-biased,3
+Fram_Strait,5,asv96,0.000582122440256,Bacteroidota,Bacteroidia,Flavobacteriales,NS9,NS9 uc,10,0.34074660283939345,7.136886845028969,summer-biased,5
+Fram_Strait,6,asv146,0.0005655920060938,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,Cryomorphaceae uc,11,0.20335280553454074,7.499999999999999,summer-biased,3
+Fram_Strait,7,asv200,0.0004864869372367,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NS10,8,0.4972385857798274,7.0,summer-biased,5
+Fram_Strait,8,asv126,0.0004598023854673,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS4,11,0.21654683032488578,5.170130312033904,spring-biased,2
+Fram_Strait,9,asv216,0.0004571197590678,Bacteroidota,Bacteroidia,Flavobacteriales,Cryomorphaceae,NS10,7,0.5792916145440716,7.254358007081001,summer-biased,5
+Fram_Strait,10,asv496,0.0004433469007614,Verrucomicrobiota,Verrucomicrobiae,Opitutales,Puniceicoccaceae,MB11C04,8,0.4699270249005543,10.1144982940974,autumn-biased,8
+Fram_Strait,11,asv296,0.0004284227863568,Verrucomicrobiota,Lentisphaeria,Victivallales,Arctic95B-14,Arctic95B-14 uc,8,0.4678495071706726,2.2362887693662303,winter-biased,1
+Fram_Strait,12,asv384,0.000403890961838,Proteobacteria,Gammaproteobacteria,Vibrionales,Vibrionaceae,Aliivibrio,11,0.21656801473983597,9.245641992918998,autumn-biased,4
+Fram_Strait,13,asv272,0.0003713238292773,Proteobacteria,Gammaproteobacteria,HOC36,HOC36 uc,HOC36 uc,10,0.24343061059706525,1.2068674371001034,winter-biased,1
+Fram_Strait,14,asv137,0.0003621270504695,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,NS2b,10,0.19318516525781362,1.4999999999999996,winter-biased,1
+Fram_Strait,15,asv43,0.0003450374702042,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,12,0.13009765750327992,6.000000000000001,summer-biased,2
+Fram_Strait,16,asv278,0.0003403415978894,Verrucomicrobiota,Verrucomicrobiae,Opitutales,Puniceicoccaceae,Lentimonas,11,0.19028390385479438,7.07912197090129,summer-biased,3
+Fram_Strait,17,asv88,0.0003343932521057,Proteobacteria,Gammaproteobacteria,Oceanospirillales,Nitrincolaceae,Nitrincolaceae uc,11,0.24202292801016648,5.829869687966097,spring-biased,3
+Fram_Strait,18,asv339,0.0003178405831998,Bacteroidota,Bacteroidia,Cytophagales,Cyclobacteriaceae,Cyclobacteriaceae uc,7,0.5946358680963214,7.293132562899896,summer-biased,6
+Fram_Strait,19,asv111,0.0002994892798777,Gemmatimonadota,BD2-11,BD2-11 uc,BD2-11 uc,BD2-11 uc,12,0.11400810337958701,1.2931325628998955,winter-biased,1
+Fram_Strait,20,asv282,0.0002930696056157,Proteobacteria,Alphaproteobacteria,Defluviicoccales,Defluviicoccales uc,Defluviicoccales uc,9,0.35450881305236276,2.2753988733236614,winter-biased,1
+SPOTS,1,86cd70d2450e3f44f4a7c543f53008ee,0.0006849003290089,Cyanobacteria,Cyanobacteriia,Synechococcales,Cyanobiaceae,Prochlorococcus_MIT9313,12,0.09678940788010224,9.742181004589552,autumn-biased,7
+SPOTS,2,ca4bcb3fbdc65259d55f88c4ac5e1b60,0.0006597945217944,Proteobacteria,Gammaproteobacteria,Cellvibrionales,Porticoccaceae,SAR92_clade,12,0.23055003656081063,3.2855208797514215,spring-biased,4
+SPOTS,3,6535f44f34ab933cad7265fa384ce933,0.0006240113442778,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Formosa,11,0.5129582535154444,4.363334032976891,spring-biased,4
+SPOTS,4,85e99ef86b9c9c5f02f2451b14cee35e,0.0005944948851757,Proteobacteria,Alphaproteobacteria,Puniceispirillales,SAR116_clade,SAR116_clade,11,0.4131513286272896,8.193110686381718,summer-biased,7
+SPOTS,5,1f344f9b751898ccc2e28e0593d6f2e9,0.0005581382825373,Actinobacteriota,Acidimicrobiia,Actinomarinales,Actinomarinaceae,Candidatus_Actinomarina,12,0.1384328087039212,10.886735145022032,autumn-biased,2
+SPOTS,6,96714124bdaeac4f81ef3db632e9149d,0.0005056688861814,Thermoplasmatota,Thermoplasmata,Marine_Group_II,Marine_Group_II,Marine_Group_II,10,0.4582720839264433,9.984628362749604,autumn-biased,11
+SPOTS,7,b974176c633442cdd4f66288565cdb91,0.0005027915551138,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Polaribacter,9,0.4513353024836387,3.8946024879782803,spring-biased,4
+SPOTS,8,84116e0fbfc1cc20a9945f057e7e2e0b,0.0004938848208912,Proteobacteria,Gammaproteobacteria,SAR86_clade,SAR86_clade,SAR86_clade,12,0.35318889042139223,11.137094549809621,autumn-biased,10
+SPOTS,9,19cb8efe1c753483c2589c74c7822ed9,0.0004140346760706,Proteobacteria,Gammaproteobacteria,Thiomicrospirales,Thioglobaceae,SUP05_cluster,12,0.0898975282998828,2.5481804983019454,winter-biased,1
+SPOTS,10,af4ec853b8f3af897984b19fd4b71d91,0.0004137117192844,Proteobacteria,Alphaproteobacteria,Rhodobacterales,Rhodobacteraceae,Planktomarina,12,0.0827749469418948,5.281141671161915,spring-biased,4
+SPOTS,11,f6f5b996c4aa1781adbc8883a21d0a5f,0.0004016656214227,Marinimicrobia_(SAR406_clade),Marinimicrobia_(SAR406_clade),Marinimicrobia_(SAR406_clade),Marinimicrobia_(SAR406_clade),Marinimicrobia_(SAR406_clade),12,0.31045817019861077,12.203694692983893,winter-biased,11
+SPOTS,12,79e3ac10a2d72159ce7374eda836582d,0.0003991217080742,Thermoplasmatota,Thermoplasmata,Marine_Group_II,Marine_Group_II,Marine_Group_II,12,0.2690880763759262,2.4548613137314317,winter-biased,1
+SPOTS,13,4cab0df7abb88b31989680d38a6e8df1,0.0003940989294725,Cyanobacteria,Cyanobacteriia,Synechococcales,Cyanobiaceae,Synechococcus_CC9902,12,0.250862640688027,9.93113541317898,autumn-biased,11
+SPOTS,14,f35c0a576bb1ab3577191cb12352c249,0.0003759177101768,Bacteroidota,Bacteroidia,Flavobacteriales,Flavobacteriaceae,Tenacibaculum,12,0.0969995162212071,3.5421284598111242,spring-biased,4
+SPOTS,15,0b1c2b9ed02095f223b442c9bdd35006,0.0003640176525607,Proteobacteria,Alphaproteobacteria,Rhodospirillales,AEGEAN-169_marine_group,AEGEAN-169_marine_group,12,0.2605830483851903,11.516045729262776,autumn-biased,1
+SPOTS,16,508daaa0a9105c11e4596a5412031140,0.000356089315635,Verrucomicrobiota,Verrucomicrobiae,Opitutales,Puniceicoccaceae,MB11C04_marine_group,12,0.26753019951737694,7.730749193291279,summer-biased,7
+SPOTS,17,9e90e1278c4c0d34f22d1fc91ef23695,0.0003440345936031,Proteobacteria,Alphaproteobacteria,SAR11_clade,Clade_I,Clade_Ia,12,0.23617241356335503,11.405393373395821,autumn-biased,12
+SPOTS,18,7d252938dc9274396c45a06fbe7121a4,0.0003419839903643,Proteobacteria,Alphaproteobacteria,Parvibaculales,OCS116_clade,OCS116_clade,12,0.25762897007553803,11.912522469197919,autumn-biased,12
+SPOTS,19,84ab35b5532099a09e3909dc5d071605,0.0003360576741742,Bacteroidota,Rhodothermia,Balneolales,Balneolaceae,Balneola,12,0.21312436118839864,8.375437861014134,summer-biased,7
+SPOTS,20,a2c45679733004eb45e94334e3d5094f,0.0003300573080552,Proteobacteria,Gammaproteobacteria,SAR86_clade,SAR86_clade,SAR86_clade,12,0.22964945647830812,12.146058984815923,winter-biased,1

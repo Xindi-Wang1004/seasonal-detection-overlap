@@ -1,0 +1,3 @@
+fram_filter,n_months,n_features,delta_beta,beta_det,beta_both,c_M,c_S
+F4_only,24,4613,0.047180343127747854,0.044149083457264995,-0.0030312596704828547,core×both,core×both
+F4_plus_HGIV_mixed_months,24,5784,0.023579135797498048,0.02463081198992666,0.001051676192428614,core×both,core×both

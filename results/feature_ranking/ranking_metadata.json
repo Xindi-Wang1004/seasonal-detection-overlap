@@ -1,0 +1,9 @@
+{
+  "d_season": "unit-circle chord length in [0,2]; same as the monthly community workflow",
+  "aggregation": "mean counts within month, then L1",
+  "B_boot": 499,
+  "B_null": 199,
+  "mc_p": "(1+exceedances)/(B+1), greater",
+  "nullA_name": "trajectory_shift (not calendar-alignment isolation)",
+  "nullB_name": "keep empirical detection mask; shuffle positive abundances"
+}

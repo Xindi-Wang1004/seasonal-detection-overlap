@@ -1,0 +1,16 @@
+statistic,value
+beta_a_pair,7.72638237499797e-05
+gamma_FE_point,5.070032688807806e-05
+gamma_exact_boot_p025,1.8454534320044942e-05
+gamma_exact_boot_p975,0.00011441200839048517
+gamma_exact_boot_min,-1.147848355833152e-05
+gamma_exact_boot_median,5.394961267347456e-05
+frac_gamma_positive_exact,0.99609375
+n_exact_draws,256.0
+n_below_point,79.0
+beta_a_within,4.7537153390818055e-05
+beta_a_between,2.97266703591618e-05
+frac_within_of_beta_a,0.6152575821854862
+frac_between_of_beta_a,0.38474241781451585
+term_cond_within_Cpbar,0.007604954185168581
+term_cond_between_Cpbar,0.004755647951833406

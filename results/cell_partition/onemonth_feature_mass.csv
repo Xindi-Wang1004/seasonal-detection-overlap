@@ -1,0 +1,5 @@
+n_features_onemonth,n_features_kept_ge2,frac_BC_mass_onemonth_if_kept,frac_BC_mass_ge2,note,site
+47382,17678,0.09044909626180839,0.9095509037381942,one-month features contribute only as detection-state mass when retained,L4
+391,4804,0.00119055506639957,0.9988094449336005,one-month features contribute only as detection-state mass when retained,Bedford_Basin
+1437,4613,0.0035691950128020505,0.9964308049871992,one-month features contribute only as detection-state mass when retained,Fram_Strait
+1898,2306,0.00969654062704234,0.990303459372962,one-month features contribute only as detection-state mass when retained,SPOTS

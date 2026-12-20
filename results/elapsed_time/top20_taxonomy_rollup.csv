@@ -1,0 +1,104 @@
+site,level,taxon,n_top20,frac_top20
+Bedford_Basin,Phylum,Bacteroidota,13,0.65
+Bedford_Basin,Phylum,Proteobacteria,5,0.25
+Bedford_Basin,Phylum,Cyanobacteria,1,0.05
+Bedford_Basin,Phylum,Crenarchaeota,1,0.05
+Bedford_Basin,Class,Bacteroidia,12,0.6
+Bedford_Basin,Class,Alphaproteobacteria,3,0.15
+Bedford_Basin,Class,Gammaproteobacteria,2,0.1
+Bedford_Basin,Class,Cyanobacteriia,1,0.05
+Bedford_Basin,Class,Nitrososphaeria,1,0.05
+Bedford_Basin,Class,Rhodothermia,1,0.05
+Bedford_Basin,Family,Flavobacteriaceae,8,0.4
+Bedford_Basin,Family,Rhodobacteraceae,2,0.1
+Bedford_Basin,Family,NS9 marine group,2,0.1
+Bedford_Basin,Family,Crocinitomicaceae,1,0.05
+Bedford_Basin,Family,Pseudoalteromonadaceae,1,0.05
+Bedford_Basin,Family,Cyanobiaceae,1,0.05
+Bedford_Basin,Family,Saprospiraceae,1,0.05
+Bedford_Basin,Family,Nitrosopumilaceae,1,0.05
+Bedford_Basin,Genus,Polaribacter,3,0.15
+Bedford_Basin,Genus,Unassigned,3,0.15
+Bedford_Basin,Genus,NS5 marine group,2,0.1
+Bedford_Basin,Genus,Fluviicola,1,0.05
+Bedford_Basin,Genus,Ascidiaceihabitans,1,0.05
+Bedford_Basin,Genus,Lentibacter,1,0.05
+Bedford_Basin,Genus,Pseudoalteromonas,1,0.05
+Bedford_Basin,Genus,Synechococcus CC9902,1,0.05
+Fram_Strait,Phylum,Bacteroidota,10,0.5
+Fram_Strait,Phylum,Proteobacteria,6,0.3
+Fram_Strait,Phylum,Verrucomicrobiota,3,0.15
+Fram_Strait,Phylum,Gemmatimonadota,1,0.05
+Fram_Strait,Class,Bacteroidia,10,0.5
+Fram_Strait,Class,Alphaproteobacteria,3,0.15
+Fram_Strait,Class,Gammaproteobacteria,3,0.15
+Fram_Strait,Class,Verrucomicrobiae,2,0.1
+Fram_Strait,Class,Lentisphaeria,1,0.05
+Fram_Strait,Class,BD2-11,1,0.05
+Fram_Strait,Family,Flavobacteriaceae,4,0.2
+Fram_Strait,Family,Cryomorphaceae,4,0.2
+Fram_Strait,Family,Puniceicoccaceae,2,0.1
+Fram_Strait,Family,Rickettsiales uc,1,0.05
+Fram_Strait,Family,Rhodobacteraceae,1,0.05
+Fram_Strait,Family,NS9,1,0.05
+Fram_Strait,Family,Arctic95B-14,1,0.05
+Fram_Strait,Family,Vibrionaceae,1,0.05
+Fram_Strait,Genus,Cryomorphaceae uc,2,0.1
+Fram_Strait,Genus,NS10,2,0.1
+Fram_Strait,Genus,Polaribacter,2,0.1
+Fram_Strait,Genus,Rickettsiales uc,1,0.05
+Fram_Strait,Genus,HOC36 uc,1,0.05
+Fram_Strait,Genus,BD2-11 uc,1,0.05
+Fram_Strait,Genus,Cyclobacteriaceae uc,1,0.05
+Fram_Strait,Genus,Nitrincolaceae uc,1,0.05
+L4,Phylum,Proteobacteria,7,0.35
+L4,Phylum,Bacteroidota,4,0.2
+L4,Phylum,Marinimicrobia (SAR406 clade),4,0.2
+L4,Phylum,Unassigned,3,0.15
+L4,Phylum,Gemmatimonadota,1,0.05
+L4,Phylum,SAR324 clade(Marine group B),1,0.05
+L4,Class,Unassigned,8,0.4
+L4,Class,Gammaproteobacteria,5,0.25
+L4,Class,Bacteroidia,4,0.2
+L4,Class,Alphaproteobacteria,2,0.1
+L4,Class,BD2-11 terrestrial group,1,0.05
+L4,Family,Unassigned,14,0.7
+L4,Family,Cryomorphaceae,2,0.1
+L4,Family,Flavobacteriaceae,2,0.1
+L4,Family,Rhodobacteraceae,1,0.05
+L4,Family,Pseudohongiellaceae,1,0.05
+L4,Genus,Unassigned,16,0.8
+L4,Genus,Formosa,2,0.1
+L4,Genus,Sulfitobacter,1,0.05
+L4,Genus,Pseudohongiella,1,0.05
+SPOTS,Phylum,Proteobacteria,9,0.45
+SPOTS,Phylum,Bacteroidota,4,0.2
+SPOTS,Phylum,Cyanobacteria,2,0.1
+SPOTS,Phylum,Thermoplasmatota,2,0.1
+SPOTS,Phylum,Actinobacteriota,1,0.05
+SPOTS,Phylum,Marinimicrobia_(SAR406_clade),1,0.05
+SPOTS,Phylum,Verrucomicrobiota,1,0.05
+SPOTS,Class,Alphaproteobacteria,5,0.25
+SPOTS,Class,Gammaproteobacteria,4,0.2
+SPOTS,Class,Bacteroidia,3,0.15
+SPOTS,Class,Cyanobacteriia,2,0.1
+SPOTS,Class,Thermoplasmata,2,0.1
+SPOTS,Class,Acidimicrobiia,1,0.05
+SPOTS,Class,Marinimicrobia_(SAR406_clade),1,0.05
+SPOTS,Class,Verrucomicrobiae,1,0.05
+SPOTS,Family,Flavobacteriaceae,3,0.15
+SPOTS,Family,Cyanobiaceae,2,0.1
+SPOTS,Family,Marine_Group_II,2,0.1
+SPOTS,Family,SAR86_clade,2,0.1
+SPOTS,Family,Porticoccaceae,1,0.05
+SPOTS,Family,SAR116_clade,1,0.05
+SPOTS,Family,Actinomarinaceae,1,0.05
+SPOTS,Family,Thioglobaceae,1,0.05
+SPOTS,Genus,Marine_Group_II,2,0.1
+SPOTS,Genus,SAR86_clade,2,0.1
+SPOTS,Genus,Prochlorococcus_MIT9313,1,0.05
+SPOTS,Genus,Marinimicrobia_(SAR406_clade),1,0.05
+SPOTS,Genus,OCS116_clade,1,0.05
+SPOTS,Genus,Clade_Ia,1,0.05
+SPOTS,Genus,MB11C04_marine_group,1,0.05
+SPOTS,Genus,AEGEAN-169_marine_group,1,0.05

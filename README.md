@@ -59,7 +59,7 @@ A full run recomputes block bootstraps, structural references, resampling checks
 3. `organelle_filter.py` removes features annotated as chloroplast or mitochondria and recomputes the primary contrasts.
 4. `onemonth_filtered.py` records the organelle-filtered Bray–Curtis mass share of features detected in exactly one month.
 5. `filtered_cell_matrix.py` writes the organelle-filtered occupancy × detection cell matrix.
-6. Later scripts add bootstrap intervals, sequencing-depth checks, product-term decompositions, elapsed-time adjustments, resampling checks, occupancy surfaces, Bedford Basin attribution checks and simulations.
+6. Later scripts add bootstrap intervals, sequencing-depth checks, product-term decompositions, elapsed-time adjustments, resampling checks, occupancy surfaces, Bedford Basin attribution checks, Bedford depth-stratified point estimates and simulations.
 7. Figure scripts redraw the main and supplementary figures under the manuscript filenames.
 
 Primary manuscript results use the organelle-filtered matrices. Organelle-inclusive outputs are retained as sensitivity analyses.
@@ -92,6 +92,7 @@ Primary manuscript results use the organelle-filtered matrices. Organelle-inclus
 | Supplementary Figure S8 | `figures/FigS_matched_summary.png` |
 | Supplementary Figure S16 | `figures/Fig6_classical_complementarity.png` |
 | Supplementary Figure S17 | `figures/FigS17_occupancy_surface.png` |
+| Supplementary Table S20 | `tables/TableS20_Bedford_depth_strata.csv` |
 
 ## Input provenance
 

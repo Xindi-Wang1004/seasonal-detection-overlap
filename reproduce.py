@@ -27,6 +27,7 @@ STEPS = [
     "leave_one_year_out.py",
     "bedford_identity.py",
     "bedford_attribution.py",
+    "bedford_depth_strata.py",
     "sampling_checks.py",
     "occupancy_surface.py",
     "elapsed_core.py",

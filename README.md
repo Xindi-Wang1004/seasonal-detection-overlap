@@ -125,7 +125,7 @@ Compare the printed digests with `data/checksums_sha256.txt`.
 
 ## Citation
 
-Wang X, Li Y. Analysis archive for seasonal detection overlap and relative-abundance differences among marine prokaryotes. Zenodo. doi:10.5281/zenodo.25437532.
+Wang X, Li Y. Analysis archive for seasonal detection overlap and relative-abundance differences among marine prokaryotes. Zenodo. doi:10.5281/zenodo.25526691.
 
 ## Contact
 
